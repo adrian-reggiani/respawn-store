@@ -9,10 +9,6 @@ const btnFavoritoDetalle = document.getElementById("btnFavoritoDetalle");
 // Variable global para guardar el id del juego seleccionado
 let id;
 
-// Airtable
-const AIRTABLE_BASE_ID = "app233GHQGT7YOGSv";
-const AIRTABLE_PAT = "Agregar Token";
-const AIRTABLE_TABLE = "Items";
 
 
 // Obtiene desde Airtable la información del juego seleccionado y la muestra en la página.
@@ -27,20 +23,13 @@ id = Number(parametros.get("id"));
 
 
 // Realiza la consulta a la API de Airtable utilizando el token de autenticación.
-const respuesta = await fetch(
-`https://api.airtable.com/v0/${AIRTABLE_BASE_ID}/${AIRTABLE_TABLE}`,
-{
-    headers:{
-        Authorization:`Bearer ${AIRTABLE_PAT}`
-    }
-}
-);
+const respuesta = await fetch("../items.json");
 
 // Convierte la respuesta de la API en un objeto JavaScript.
-const data = await respuesta.json();
+
 
 // Obtiene únicamente los campos de cada registro recibido desde Airtable.
-const juegos = data.records.map(registro => registro.fields);
+const juegos = await respuesta.json();
 
     // Busca el juego cuyo id coincide con el recibido por la URL
     const juegoSeleccionado = juegos.find(e => e.id === id);
