@@ -1,44 +1,27 @@
-# Adrian Reggiani
-
-## Aplicaciones Web Cliente - Comisión 86795
-
 # 🎮 Respawn Store
 
-Respawn Store es una tienda web de videojuegos desarrollada como trabajo práctico para la materia **Aplicaciones Web Cliente**.
+Tienda web de videojuegos con estética gamer, desarrollada en HTML, CSS y JavaScript, sin frameworks. Proyecto individual de la Tecnicatura Superior en Desarrollo de Software (ISTEA).
 
-La aplicación permite explorar un catálogo de juegos, visualizar el detalle de cada producto, agregar títulos al carrito de compras y administrar una lista de favoritos. Toda la información se obtiene desde un archivo JSON y los datos del usuario se almacenan localmente mediante **LocalStorage**, permitiendo conservar el carrito y los favoritos entre sesiones.
+**[▶ Ver la tienda](https://adrian-reggiani.github.io/respawn-store/)**
 
-El diseño está inspirado en la estética gamer, utilizando una paleta de colores neón, tipografía moderna y una interfaz responsive adaptable a distintos dispositivos.
-
----
+![Respawn Store](captura.png)
 
 ## Funcionalidades
+- Catálogo dinámico cargado desde un archivo JSON
+- Página de detalle para cada juego
+- Carrito con control de cantidades, total y simulación de compra
+- Lista de favoritos
+- Carrito y favoritos guardados en Local Storage
+- Notificaciones al agregar o quitar juegos
+- Diseño responsive para computadoras, tablets y celulares
 
-* Visualización del catálogo de videojuegos.
-* Página de detalle para cada juego.
-* Agregar y eliminar juegos de favoritos.
-* Carrito de compras con control de cantidades.
-* Persistencia de datos mediante LocalStorage.
-* Carga dinámica de información utilizando Fetch API.
-* Diseño responsive para computadoras, tablets y dispositivos móviles.
+## Tecnologías
+HTML5, CSS3 (Flexbox y Media Queries), JavaScript (ES6), Fetch API y Local Storage
 
----
-
-## Tecnologías utilizadas
-
-* HTML5
-* CSS3
-* JavaScript (ES6)
-* JSON
-* Fetch API
-* LocalStorage
-* Flexbox
-* Media Queries
-
----
+## Qué aprendí
+- Generar contenido dinámico y manejar eventos con el DOM
+- Pasar datos entre páginas mediante parámetros en la URL
+- Conectar una API con token (Airtable) y por qué no debe quedar expuesto en el frontend
 
 ## Autor
-
-**Adrian Reggiani**
-
-Trabajo práctico realizado para la materia **Aplicaciones Web Cliente**.
+**Adrián Reggiani** – [LinkedIn](https://www.linkedin.com/in/adrian-reggiani/)
